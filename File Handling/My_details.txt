@@ -1,0 +1,15 @@
+Name: MAnjitha
+Age: 26
+Degree: Computer Science and AI
+Country: Sri Lanka
+Skills: Python, Java, React
+Goal: Data Scientist
+
+Skills: Python, Java, React
+Goal: Data Scientist
+
+Skills: Python, Java, React
+Goal: Data Scientist
+
+Skills: Python, Java, React
+Goal: Data Scientist

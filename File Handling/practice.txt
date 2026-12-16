@@ -1,0 +1,3 @@
+Python is easy to learn
+I am learning File Handling in Python
+I will become a Data Scientist
