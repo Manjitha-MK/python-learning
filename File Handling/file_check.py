@@ -11,3 +11,9 @@ try:
         print(content)
 except FileNotFoundError:
     print("File not found")
+
+if os.path.exists("practice.txt"):
+    os.remove("practice.txt")
+    print("File deleted successfully")
+else:
+    print("File does not exist")
